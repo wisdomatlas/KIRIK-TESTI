@@ -1,0 +1,126 @@
+{
+  "books": [
+    {
+      "volume": 1,
+      "title": "Kırık Testi",
+      "pages": 168,
+      "bookmarks": 115,
+      "empty_pages": 1
+    },
+    {
+      "volume": 2,
+      "title": "Sohbet-i Canan",
+      "pages": 136,
+      "bookmarks": 92,
+      "empty_pages": 1
+    },
+    {
+      "volume": 3,
+      "title": "Gurbet Ufukları",
+      "pages": 160,
+      "bookmarks": 95,
+      "empty_pages": 1
+    },
+    {
+      "volume": 4,
+      "title": "Ümit Burcu",
+      "pages": 269,
+      "bookmarks": 132,
+      "empty_pages": 1
+    },
+    {
+      "volume": 5,
+      "title": "İkindi Yağmurları",
+      "pages": 319,
+      "bookmarks": 239,
+      "empty_pages": 1
+    },
+    {
+      "volume": 6,
+      "title": "Diriliş Çağrısı",
+      "pages": 264,
+      "bookmarks": 215,
+      "empty_pages": 1
+    },
+    {
+      "volume": 7,
+      "title": "Ölümsüzlük İksiri",
+      "pages": 228,
+      "bookmarks": 177,
+      "empty_pages": 1
+    },
+    {
+      "volume": 8,
+      "title": "Vuslat Muştusu",
+      "pages": 239,
+      "bookmarks": 159,
+      "empty_pages": 1
+    },
+    {
+      "volume": 9,
+      "title": "Kalb İbresi",
+      "pages": 227,
+      "bookmarks": 175,
+      "empty_pages": 1
+    },
+    {
+      "volume": 10,
+      "title": "Cemre Beklentisi",
+      "pages": 216,
+      "bookmarks": 174,
+      "empty_pages": 1
+    },
+    {
+      "volume": 11,
+      "title": "Yaşatma İdeali",
+      "pages": 204,
+      "bookmarks": 146,
+      "empty_pages": 2
+    },
+    {
+      "volume": 12,
+      "title": "Yenilenme Cehdi",
+      "pages": 226,
+      "bookmarks": 185,
+      "empty_pages": 1
+    },
+    {
+      "volume": 13,
+      "title": "Mefkûre Yolculuğu",
+      "pages": 168,
+      "bookmarks": 174,
+      "empty_pages": 2
+    },
+    {
+      "volume": 14,
+      "title": "Buhranlı Günler ve Ümit Atlasımız",
+      "pages": 186,
+      "bookmarks": 185,
+      "empty_pages": 1
+    },
+    {
+      "volume": 15,
+      "title": "Yolun Kaderi",
+      "pages": 467,
+      "bookmarks": 176,
+      "empty_pages": 1
+    },
+    {
+      "volume": 22,
+      "title": "Kaos, İmtihan ve Ümit",
+      "pages": 284,
+      "bookmarks": 119,
+      "empty_pages": 4
+    }
+  ],
+  "missing": [
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+  ],
+  "integrity": "ok",
+  "foreign_key_errors": []
+}

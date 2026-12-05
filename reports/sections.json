@@ -1,0 +1,237 @@
+{
+  "books": [
+    {
+      "volume": 1,
+      "levels": {
+        "1": 7,
+        "2": 9,
+        "3": 99
+      },
+      "sections": 115
+    },
+    {
+      "volume": 2,
+      "levels": {
+        "1": 10,
+        "2": 8,
+        "3": 74
+      },
+      "sections": 92
+    },
+    {
+      "volume": 3,
+      "levels": {
+        "1": 9,
+        "2": 10,
+        "3": 76
+      },
+      "sections": 95
+    },
+    {
+      "volume": 4,
+      "levels": {
+        "1": 35,
+        "2": 97
+      },
+      "sections": 132
+    },
+    {
+      "volume": 5,
+      "levels": {
+        "1": 35,
+        "2": 204
+      },
+      "sections": 239
+    },
+    {
+      "volume": 6,
+      "levels": {
+        "1": 29,
+        "2": 175,
+        "3": 11
+      },
+      "sections": 215
+    },
+    {
+      "volume": 7,
+      "levels": {
+        "1": 30,
+        "2": 147
+      },
+      "sections": 177
+    },
+    {
+      "volume": 8,
+      "levels": {
+        "1": 30,
+        "2": 129
+      },
+      "sections": 159
+    },
+    {
+      "volume": 9,
+      "levels": {
+        "1": 38,
+        "2": 137
+      },
+      "sections": 175
+    },
+    {
+      "volume": 10,
+      "levels": {
+        "1": 37,
+        "2": 137
+      },
+      "sections": 174
+    },
+    {
+      "volume": 11,
+      "levels": {
+        "1": 36,
+        "2": 106,
+        "3": 4
+      },
+      "sections": 146
+    },
+    {
+      "volume": 12,
+      "levels": {
+        "1": 45,
+        "2": 140
+      },
+      "sections": 185
+    },
+    {
+      "volume": 13,
+      "levels": {
+        "1": 43,
+        "2": 131
+      },
+      "sections": 174
+    },
+    {
+      "volume": 14,
+      "levels": {
+        "1": 41,
+        "2": 144
+      },
+      "sections": 185
+    },
+    {
+      "volume": 15,
+      "levels": {
+        "1": 36,
+        "2": 140
+      },
+      "sections": 176
+    },
+    {
+      "volume": 22,
+      "levels": {
+        "1": 48,
+        "2": 71
+      },
+      "sections": 119
+    }
+  ],
+  "review": [
+    [
+      1,
+      1,
+      "Jenerik",
+      "heading not matched; page boundary estimate"
+    ],
+    [
+      2,
+      1,
+      "Jenerik",
+      "heading not matched; page boundary estimate"
+    ],
+    [
+      3,
+      1,
+      "Jenerik",
+      "heading not matched; page boundary estimate"
+    ],
+    [
+      3,
+      85,
+      "Asker",
+      "heading not matched; page boundary estimate"
+    ],
+    [
+      4,
+      1,
+      "Jenerik",
+      "heading not matched; page boundary estimate"
+    ],
+    [
+      5,
+      1,
+      "Jenerik",
+      "heading not matched; page boundary estimate"
+    ],
+    [
+      6,
+      1,
+      "Jenerik",
+      "heading not matched; page boundary estimate"
+    ],
+    [
+      6,
+      105,
+      "İslâm’da İşçi Hakları ve İşçi-İşveren Münasebetleri",
+      "heading not matched; page boundary estimate"
+    ],
+    [
+      6,
+      185,
+      "Teennî Rahman’dan, Acele Şeytan’dan...",
+      "heading not matched; page boundary estimate"
+    ],
+    [
+      6,
+      193,
+      "Teennî Rahman’dan, Acele Şeytan’dan...",
+      "heading not matched; page boundary estimate"
+    ],
+    [
+      7,
+      1,
+      "Jenerik",
+      "heading not matched; page boundary estimate"
+    ],
+    [
+      8,
+      1,
+      "Jenerik",
+      "heading not matched; page boundary estimate"
+    ],
+    [
+      8,
+      25,
+      "Hadislerin Ezberlenmesinde Şok Tesiri Mülâhazası",
+      "heading not matched; page boundary estimate"
+    ],
+    [
+      9,
+      1,
+      "Jenerik",
+      "heading not matched; page boundary estimate"
+    ],
+    [
+      10,
+      1,
+      "Jenerik",
+      "heading not matched; page boundary estimate"
+    ],
+    [
+      11,
+      1,
+      "Jenerik",
+      "heading not matched; page boundary estimate"
+    ]
+  ],
+  "integrity": "ok",
+  "foreign_keys": []
+}

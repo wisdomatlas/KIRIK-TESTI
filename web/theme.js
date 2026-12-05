@@ -1,0 +1,1 @@
+try{document.documentElement.classList.toggle('dark',localStorage.getItem('kt-theme')==='dark')}catch{};document.getElementById('theme').addEventListener('click',()=>{const dark=document.documentElement.classList.toggle('dark');try{localStorage.setItem('kt-theme',dark?'dark':'light')}catch{}});

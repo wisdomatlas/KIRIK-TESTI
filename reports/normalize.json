@@ -1,0 +1,134 @@
+{
+  "books": [
+    {
+      "volume": 1,
+      "pages": 168,
+      "empty": 1,
+      "headers": 0,
+      "joins": 5,
+      "replacement_chars": 0
+    },
+    {
+      "volume": 2,
+      "pages": 136,
+      "empty": 1,
+      "headers": 0,
+      "joins": 16,
+      "replacement_chars": 0
+    },
+    {
+      "volume": 3,
+      "pages": 160,
+      "empty": 1,
+      "headers": 0,
+      "joins": 12,
+      "replacement_chars": 0
+    },
+    {
+      "volume": 4,
+      "pages": 269,
+      "empty": 1,
+      "headers": 0,
+      "joins": 20,
+      "replacement_chars": 0
+    },
+    {
+      "volume": 5,
+      "pages": 319,
+      "empty": 1,
+      "headers": 0,
+      "joins": 26,
+      "replacement_chars": 0
+    },
+    {
+      "volume": 6,
+      "pages": 264,
+      "empty": 1,
+      "headers": 0,
+      "joins": 24,
+      "replacement_chars": 0
+    },
+    {
+      "volume": 7,
+      "pages": 228,
+      "empty": 1,
+      "headers": 0,
+      "joins": 29,
+      "replacement_chars": 0
+    },
+    {
+      "volume": 8,
+      "pages": 239,
+      "empty": 1,
+      "headers": 0,
+      "joins": 20,
+      "replacement_chars": 0
+    },
+    {
+      "volume": 9,
+      "pages": 227,
+      "empty": 1,
+      "headers": 0,
+      "joins": 19,
+      "replacement_chars": 0
+    },
+    {
+      "volume": 10,
+      "pages": 216,
+      "empty": 1,
+      "headers": 0,
+      "joins": 13,
+      "replacement_chars": 0
+    },
+    {
+      "volume": 11,
+      "pages": 204,
+      "empty": 2,
+      "headers": 0,
+      "joins": 14,
+      "replacement_chars": 0
+    },
+    {
+      "volume": 12,
+      "pages": 226,
+      "empty": 1,
+      "headers": 0,
+      "joins": 22,
+      "replacement_chars": 0
+    },
+    {
+      "volume": 13,
+      "pages": 168,
+      "empty": 2,
+      "headers": 0,
+      "joins": 18,
+      "replacement_chars": 0
+    },
+    {
+      "volume": 14,
+      "pages": 186,
+      "empty": 1,
+      "headers": 0,
+      "joins": 16,
+      "replacement_chars": 0
+    },
+    {
+      "volume": 15,
+      "pages": 467,
+      "empty": 1,
+      "headers": 1,
+      "joins": 3515,
+      "replacement_chars": 0
+    },
+    {
+      "volume": 22,
+      "pages": 284,
+      "empty": 4,
+      "headers": 341,
+      "joins": 3363,
+      "replacement_chars": 0
+    }
+  ],
+  "integrity": "ok",
+  "foreign_key_errors": []
+}

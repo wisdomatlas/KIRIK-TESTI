@@ -1,0 +1,17 @@
+{
+  "name": "kirik-testi",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "py scripts/build_site.py && py scripts/release_site.py --prepare && pagefind --site dist",
+    "search:index": "pagefind --site dist",
+    "preview": "py -m http.server 8092 --directory dist",
+    "check": "py scripts/release_site.py",
+    "predeploy": "npm run build && npm run check",
+    "deploy": "gh-pages -d dist --dotfiles"
+  },
+  "devDependencies": {
+    "gh-pages": "6.3.0",
+    "pagefind": "1.6.0"
+  }
+}
